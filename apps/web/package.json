@@ -12,12 +12,12 @@
     "test:e2e": "playwright test"
   },
   "dependencies": {
-    "@astrojs/rss": "^4.0.19",
+    "@astrojs/rss": "^4.0.20",
     "@soy1limon/core": "workspace:*",
     "@soy1limon/db": "workspace:*",
     "@soy1limon/markdown": "workspace:*",
     "@soy1limon/themes": "workspace:*",
-    "astro": "^7.3.8"
+    "astro": "^7.4.14"
   },
   "devDependencies": {
     "@astrojs/check": "^0.9.10",
